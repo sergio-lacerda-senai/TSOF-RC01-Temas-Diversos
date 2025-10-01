@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Senai\\Desktop\\Prepara\u00E7\u00E3o\\TSOF\\Recupera\u00E7\u00E3o\\Rec-Tema-1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{12B9418C-2987-4AFD-ADCD-BDA87EA8AFCD}|Rec-Tema-1\\Rec-Tema-1.csproj|c:\\users\\senai\\desktop\\prepara\u00E7\u00E3o\\tsof\\recupera\u00E7\u00E3o\\rec-tema-1\\rec-tema-1\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12B9418C-2987-4AFD-ADCD-BDA87EA8AFCD}|Rec-Tema-1\\Rec-Tema-1.csproj|solutionrelative:rec-tema-1\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Notas.cs",
+              "DocumentMoniker": "C:\\Users\\Senai\\Desktop\\Prepara\u00E7\u00E3o\\TSOF\\Recupera\u00E7\u00E3o\\Rec-Tema-1\\Rec-Tema-1\\Notas.cs",
+              "RelativeDocumentMoniker": "Rec-Tema-1\\Notas.cs",
+              "ToolTip": "C:\\Users\\Senai\\Desktop\\Prepara\u00E7\u00E3o\\TSOF\\Recupera\u00E7\u00E3o\\Rec-Tema-1\\Rec-Tema-1\\Notas.cs",
+              "RelativeToolTip": "Rec-Tema-1\\Notas.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:15:53.581Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
